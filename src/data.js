@@ -1,4 +1,4 @@
-// ─── Configuración de la tienda (cambiar aquí para cada cliente) ───
+// ─── Configuración de la tienda (cambiar aquí para personalizar la tienda) ───
 export const STORE = {
   name: 'Voltio Celulares',
   whatsapp: '51955555555',            // número de ejemplo

@@ -11,7 +11,7 @@ export default function Footer() {
       </div>
       <div className="wrap legal"><details className="credits"><summary>Créditos de fotos (CC BY 2.0)</summary>
           <p>Fotos referenciales del Open Images Dataset, licencia <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>. Autores: {PHOTO_CREDITS.map(([, a, u], i) => <React.Fragment key={u}>{i ? ', ' : ''}<a href={u} target="_blank" rel="noopener">{a}</a></React.Fragment>)}.</p>
-        </details><span>Diseño y desarrollo: MILOVAN Digital Services</span></div>
+        </details><span>Proyecto demo de Milovan · Estudiante de Ing. de Sistemas (UPN)</span></div>
     </footer>
   )
 }
